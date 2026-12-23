@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-BR" manifest="cache.appcache">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>MatheusGrz141GoldHEN 14.02</title>
+  <style>
+    html { background: #10141c; color: #f2f5fa; }
+    body {
+      max-width: 38rem;
+      margin: 8vh auto 0;
+      padding: 0 1.5rem 2rem;
+      font: 1rem/1.55 system-ui, sans-serif;
+    }
+    header { margin-bottom: 1.75rem; }
+    h1 { margin: 0; font-size: 3rem; line-height: 1.1; color: #ffdc85; }
+    header p, footer { color: #adb8c9; }
+    header p { margin: .5rem 0 0; }
+    main {
+      padding: 1.25rem 1.5rem;
+      border: 1px solid #354154;
+      border-radius: 1rem;
+      background: #191f2b;
+    }
+    main p { margin: 0; overflow-wrap: break-word; }
+    #count { margin-top: .5rem; font-size: 1.25rem; font-weight: bold; }
+    #cache:not(:empty) { margin-top: .75rem; color: #adb8c9; }
+    footer { margin-top: 1.25rem; font-size: .875rem; }
+  </style>
+</head>
+<body>
+  <header><h1>GoldHEN</h1><p>PS4 · 14.02</p></header>
+  <main>
+    <p>O GoldHEN será iniciado automaticamente.</p>
+    <p id="count" aria-live="polite">Preparando…</p>
+    <p id="cache" aria-live="polite"></p>
+    <form id="pick" hidden>
+      <input type="radio" name="payload" value="goldhen" checked>
+      <input type="checkbox" id="auto" checked>
+    </form>
+  </main>
+  <footer>Por MatheusGrz141</footer>
+  <script src="launch.js"></script>
+</body>
+</html>

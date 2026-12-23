@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<title>Host de exploits para PS4 por GamerHack</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<script>
+var histlength=history.length;history.go(-histlength 2);
+</script>
+<h1 id=msgs>Host de exploits para PS4 por GamerHack</h1>
+<hr>
+<br>
+<div id=menu>
+<h1 style="font-size: 18px;color: yellow;">Selecione a versão do firmware</h1>
+<button class="btn btn-multi" onmouseover="msgs.innerHTML='Host GoldHEN para PS4 com firmware 5.05 ou de 7.00 a 14.02 (seleção automática de exploit)'" onmouseout="msgs.innerHTML='Host de exploits para PS4 por GamerHack'" onclick="location.replace('g2all/index.html')"> GoldHEN multiversão </button>
+<button class="btn" onmouseover="msgs.innerHTML='Host v2.5 para PS4 5.05'" onmouseout="msgs.innerHTML='Host de exploits para PS4 por GamerHack'" onclick="location.replace('505/index.html')"> 5.05 v2.5 </button>
+<a href="672goldhen/index.html"><button class="btn" onmouseover="msgs.innerHTML='Host GoldHEN para PS4 6.72'" onmouseout="msgs.innerHTML='Host de exploits para PS4 por GamerHack'"> 6.72 GoldHEN </button></a>
+<a href="672/index.html"><button class="btn" onmouseover="msgs.innerHTML='Host v3.0 para PS4 6.72'" onmouseout="msgs.innerHTML='Host de exploits para PS4 por GamerHack'"> 6.72 v3.0 </button></a>
+<br>
+<a href="900goldhen/index.html"><button class="btn" onmouseover="msgs.innerHTML='Host GoldHEN para PS4 9.00 (FontFaceSet do WebKit)'" onmouseout="msgs.innerHTML='Host de exploits para PS4 por GamerHack'"> 9.00 GoldHEN </button></a>
+<a href="900v3/index.html"><button class="btn" onmouseover="msgs.innerHTML='Host v3.0 para PS4 9.00 (FontFaceSet do WebKit)'" onmouseout="msgs.innerHTML='Host de exploits para PS4 por GamerHack'"> 9.00 v3.0 </button></a>
+<br>
+<button class="btn" onmouseover="msgs.innerHTML='Restaurar um host no Guia do usuário sem usar DNS'" onmouseout="msgs.innerHTML='Host de exploits para PS4 por GamerHack'" onclick="location.replace('restore/index.html')"> Restaurar host </button>
+<br>
+<button class="btn btn-onln" onmouseover="msgs.innerHTML='Se você gosta do meu trabalho, pode me apoiar com uma doação.'" onmouseout="msgs.innerHTML='Host de exploits para PS4 por GamerHack'" onclick="donations()" style="margin-top: 137px;margin-bottom: 77px;width: 468px;"> Doações (somente em criptomoedas) </button>
+<h1 style="margin-top: 78px;">Criado por:<a href="https://twitter.com/GamerHack93" style="color: #f31414;margin-left: 10px;margin-right: 10px;">@GamerHack93</a>Agradecimentos especiais a todos os desenvolvedores da comunidade.</h1>
+</div>
+<div id=crypto>
+<h1 style="font-size: 18px;color: yellow;">Doe com Bitcoin (BTC):</h1>
+<img src="btc.jpg" width="150" height="150">
+<br>
+<h1 style="font-size: 18px;">bc1q6cnsykmvem6zgw8wag3ygee0jkhtxj6rkp2nrm</h1>
+<br>
+<h1 style="font-size: 18px;color: yellow;">Doe com Ethereum (ETH):</h1>
+<img src="eth.jpg" width="150" height="150">
+<h1 style="font-size: 18px;">0x7Ae1825ddE196925dB8B7832F436cA0eAeaF932c</h1>
+<button class="btn" onclick="load_menu()"> Voltar </button>
+</div>
+<script>
+function donations(){
+document.getElementById("crypto").style.display = "block";
+document.getElementById("menu").style.display = "none";
+}
+
+function load_menu(){
+document.getElementById("menu").style.display = "block";
+document.getElementById("crypto").style.display = "none";
+}
+</script>
+</body>
+</html>
